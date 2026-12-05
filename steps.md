@@ -20,7 +20,7 @@
 
 11. **`app/api/routes.py`** — Create FastAPI endpoints for chatting with the Agentic RAG system, uploading documents, health checks, and audit information.
 
-12. **`main.py`** — Create the main FastAPI application and connect the API routes, templates, and static files.
+12. **`main.py`** — Create the main FastAPI application and connect the API routes, templates, and static files and create the final application entry point to start the FastAPI server.
 
 13. **`templates/index.html`** — Build the main UI structure for chat, Agentic RAG workflow visualization, document upload, sources, and agent trace.
 
@@ -28,5 +28,4 @@
 
 15. **`static/js/app.js`** — Connect the frontend with FastAPI and display answers, citations, source routes, execution traces, and upload results dynamically.
 
-16. **`run.py`** — Create the final application entry point to start the FastAPI server.
 
